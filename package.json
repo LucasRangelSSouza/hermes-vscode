@@ -326,18 +326,18 @@
     "test:audit-policy": "node --test scripts/audit-all-locked.test.mjs"
   },
   "devDependencies": {
-    "@secretlint/secretlint-rule-preset-recommend": "^10.2.2",
+    "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
     "@types/dompurify": "^3.0.5",
-    "@types/node": "^20.0.0",
-    "@types/vscode": "^1.85.0",
-    "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^3.9.2",
-    "secretlint": "^10.2.2",
-    "ts-loader": "^9.5.0",
-    "tsx": "^4.20.6",
-    "typescript": "^5.3.0",
-    "webpack": "^5.89.0",
-    "webpack-cli": "^5.1.4"
+    "@types/node": "^26.6.12",
+    "@types/vscode": "^1.150.0",
+    "@vscode/test-electron": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
+    "secretlint": "^14.1.0",
+    "ts-loader": "^9.6.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "webpack": "^5.114.0",
+    "webpack-cli": "^7.3.3"
   },
   "dependencies": {
     "dompurify": "^3.4.12",
